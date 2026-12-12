@@ -1,0 +1,16 @@
+[package]
+name = "cenu-moe"
+version = "0.1.0"
+edition = "2021"
+description = "Run 35B Mixture-of-Experts LLMs on a laptop with less RAM than the model: SSD-streamed experts with a cycle-aware (CENU) expert cache, Metal GPU decode, OpenAI-compatible API."
+license = "MIT"
+readme = "README.md"
+build = "build.rs"
+
+[dependencies]
+json = { path = "vendor/json" }
+httparse = { path = "vendor/httparse" }
+
+[[bin]]
+name = "cenu-moe"
+path = "src/main.rs"
